@@ -1,0 +1,11 @@
+node_modules
+.next
+# generated from ../sdk and ../target by scripts/sync.mjs
+lib
+next-env.d.ts
+*.tsbuildinfo
+# used payments of the demo provider
+.data
+# server-only keys (Anthropic, Telegram) and the Privy App ID
+.env
+.env*.local

@@ -1,0 +1,19 @@
+# Build output. The IDL and TypeScript types stay in the repo: the SDK, tests and
+# dashboard import them, so a fresh clone builds the dashboard without Rust.
+/target/*
+!/target/idl/
+!/target/types/
+node_modules
+.anchor
+test-ledger
+.DS_Store
+**/*.rs.bk
+
+# Keys and local settings: never commit
+*-keypair.json
+demo/.agent-keypair.json
+.env
+.env*.local
+
+# Presenter notes (local only)
+PITCH.md
