@@ -153,7 +153,8 @@ export function AgentChat({ run, busy, setBusy }: { run: ToolRun; busy: boolean;
     setRows([]);
   };
 
-  if (!status) return null;
+  // Shown only when the server has an Anthropic API key (README: "Claude agent").
+  if (!status?.enabled) return null;
   return (
     <section className="agent" aria-label="Real AI agent">
       <div className="row between">
@@ -171,13 +172,7 @@ export function AgentChat({ run, busy, setBusy }: { run: ToolRun; busy: boolean;
         )}
       </div>
 
-      {!status.enabled ? (
-        <div className="agent-off small">
-          To turn on the Claude agent, add <span className="mono">ANTHROPIC_API_KEY=…</span> to{" "}
-          <span className="mono">dashboard/.env.local</span> on the server and restart it. The key stays on the server and is never sent to the browser.
-        </div>
-      ) : (
-        <>
+      <>
           {rows.length > 0 && (
             <div className="agent-log" ref={logRef} aria-live="polite">
               {rows.map((r, i) =>
@@ -243,8 +238,7 @@ export function AgentChat({ run, busy, setBusy }: { run: ToolRun; busy: boolean;
               {busy ? "Working…" : "Send"}
             </button>
           </form>
-        </>
-      )}
+      </>
     </section>
   );
 }

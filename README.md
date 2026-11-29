@@ -123,7 +123,7 @@ Open http://localhost:3000 in Windows (WSL forwards the port). The validator kee
 1. Put a key in `dashboard/.env.local`: `ANTHROPIC_API_KEY=sk-ant-...`
 2. Restart `npm run start:local`
 
-The browser runs the agent loop: `/api/agent` (server-only key, fixed system prompt and tools, model `claude-opus-5-5`) returns Claude's next step, and the tool calls run in the browser because they pay with the agent's key, which lives there. Whatever the model asks for, the program decides what is paid. Without a key the panel shows these setup steps and the rest of the demo works as before.
+The browser runs the agent loop: `/api/agent` (server-only key, fixed system prompt and tools, model `claude-opus-5-5`) returns Claude's next step, and the tool calls run in the browser because they pay with the agent's key, which lives there. Whatever the model asks for, the program decides what is paid. Without a key the panel stays hidden, and the rest of the demo works as before.
 
 ### Notifications
 
