@@ -1,6 +1,7 @@
 {
   "name": "agentvault",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "test": "anchor test --validator legacy",
     "demo": "ts-node demo/agent.ts",

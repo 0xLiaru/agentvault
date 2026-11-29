@@ -2,6 +2,7 @@
 name = "agent_vault"
 version = "0.1.0"
 description = "AgentVault: spending guardrails for AI agents on Solana"
+license = "MIT"
 edition.workspace = true
 rust-version.workspace = true
 

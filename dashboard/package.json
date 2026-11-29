@@ -1,6 +1,7 @@
 {
   "name": "agentvault-dashboard",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "sync": "node scripts/sync.mjs",
     "predev": "node scripts/sync.mjs",

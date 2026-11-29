@@ -158,3 +158,7 @@ Send the SOL from any testnet wallet, or use the button in the dashboard banner.
 - Approve/reject from Telegram or Slack in one tap (alerts already work)
 - Payment kit for GPU/cloud/API providers, mainnet with USDC
 - Token-2022 is already supported (`token_interface`)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
